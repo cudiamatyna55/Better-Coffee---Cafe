@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Better Coffee | Gapan</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Georgia', serif;
+    background:#f4f1ea;
+    color:#4b3f2f;
+    line-height:1.6;
+}
+
+main{
+    max-width:1100px;
+    margin:50px auto;
+    padding:0 20px;
+}
+
+section{
+    margin-bottom:70px;
+}
+
+h2{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:#6F4F37;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(rgb(43, 31, 14), rgba(0,0,0,0.6));
+    color:white;
+    padding:8px 20px;
+}
+
+.header-content{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+header h1{
+    font-size:2.8rem;
+}
+
+header img{
+    width:120px;
+    height:auto;
+    align-self:left;
+}
+
+/* ABOUT */
+.about-us{
+    background:white;
+    padding:30px;
+    border-left:6px solid #6F4F37;
+    border-radius:10px;
+}
+
+/* HOURS */
+.hours-section{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    border-left:6px solid #6F4F37;
+}
+
+.menu{
+    background:linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65));
+    padding:40px;
+    border-radius:15px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.menu-item{
+    background:rgba(255,255,255,0.95);
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s ease;
+}
+
+.menu-item:hover{
+    transform:translateY(-8px);
+}
+
+.menu-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.products img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s ease;
+}
+
+.products img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact-section{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+/* FORM */
+.form-container{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, select, textarea{
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+input:focus, select:focus, textarea:focus{
+    outline:none;
+    border-color:#6F4F37;
+}
+
+button{
+    padding:14px;
+    background:#6F4F37;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+button:hover{
+    background:#8B6F47;
+    transform:translateY(-2px);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#6F4F37;
+    color:white;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .header-content{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+    background: #6F4F37;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="Images/logo.png" alt="Better Coffee Logo">
+        <div>
+            <h1>Better Coffee</h1>
+            <p>A place to pause, sip, and just be.</p>
+        </div>
+    </div>
+</header>
+
+<div class="nav">
+    <a href="#about">About Us</a>
+    <a href="#hours">Opening Hours</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#order">Order Now</a>
+</div>
+
+<main>
+
+<section class="about-us" id="about">
+    <h2>About Us</h2>
+    <p>
+        Better Coffee is a cozy space in Gapan where you can relax, study,
+        work, or catch up with friends. Every cup is made with care to give
+        comfort, warmth, and satisfaction — just like home.
+    </p>
+</section>
+
+<section class="hours-section" id="hours">
+    <h2>Opening Hours</h2>
+    <p><strong>Monday:</strong> Closed</p>
+    <p><strong>Tuesday – Sunday:</strong> 3:00 PM – 11:45 PM</p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu"></div>
+    <h3>DRINKS</h3>
+    <p><strong>Coffee-Based</strong> (Hot & Cold)</p>
+    <br>
+        <div class="menu-item">
+            <h3>Americano</h3>
+            <p><strong>₱85---hot</strong></p>
+            <p><strong>₱75---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Cappuccino</h3>
+            <p><strong>₱90---hot</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Latte</h3>
+            <p><strong>₱90---hot</strong></p>
+            <p><strong>₱110---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Spanish Latte</h3>
+            <p><strong>₱110---hot</strong></p>
+            <p><strong>₱130---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Vanilla</h3>
+            <p><strong>₱110---hot</strong></p>
+            <p><strong>₱140---cold</strong></p>
+        </div>
+        <br>
+        
+    <p><strong>Milk-Based</strong> (Hot & Cold)</p>
+    <br>
+        <div class="menu-item">
+            <h3>Matcha</h3>
+            <p><strong>₱120---hot</strong></p>
+            <p><strong>₱140---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Matcha Berry</h3>
+            <p><strong>₱150---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Signature Chocolate</h3>
+            <p><strong>₱110---hot</strong></p>
+            <p><strong>₱130---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Choco Berry</h3>
+            <p><strong>₱140---cold</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Strawberry Milk</h3>
+            <p><strong>₱130---cold</strong></p>
+        </div>
+    <br>
+    <p><strong>Frappe</strong> (Cold)</p>
+    <br>
+            <div class="menu-item">
+                <h3>Chocolate Chip</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Cookies & Cream</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Blueberry & Cream</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Strawberry & Cream</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Matcha & Cream</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Pure Matcha</h3>
+                <p><strong>₱150</strong></p>
+            </div>
+    <br>
+    <p><strong>Signature Drinks</strong> (Cold)</p>
+    <br>
+        <div class="menu-item">
+            <h3>Sea Salt Cream</h3>
+            <p><strong>₱140</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Coconut Latte</h3>
+            <p><strong>₱150</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Triple White</h3>
+            <p><strong>₱155</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Iced Breve Float</h3>
+            <p><strong>₱155</strong></p>
+        </div>
+    <br>
+
+    <p><strong>Cloud Series</strong> (Cold)</p>
+    <br>
+        <div class="menu-item">
+            <h3>Ube Sea Salt</h3>
+            <p><strong>₱140</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Nutella Sea Salt</h3>
+            <p><strong>₱155</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Biscoff Sea Salt</h3>
+            <p><strong>₱165</strong></p>
+        </div>
+    <br>
+
+    <p><strong>Biscoff Series</strong> (Cold)</p>
+    <br>
+        <div class="menu-item">
+            <h3>Biscoff Latte</h3>
+            <p><strong>₱165</strong></p>
+        </div>
+        <br>
+        <div class="menu-item">
+            <h3>Biscoff Frappe</h3>
+            <p><strong>₱150</strong></p>
+        </div>
+    <br>
+        
+    <p><strong>Customize Your Drink</strong></p>
+    <br>
+        <div class="menu-item">
+                <h3>Espresso Shot</h3>
+                <p><strong>₱25</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Syrup/Sauce</h3>
+                <p><strong>₱25</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Whipped Cream</h3>
+                <p><strong>₱25</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Caramel/Choco Drizzle</h3>
+                <p><strong>₱25</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Sub Oat</h3>
+                <p><strong>₱40</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Coffee Jelly</h3>
+                <p><strong>₱20</strong></p>
+            </div>
+    <br>
+    
+    <h3>FOOD</h3>
+    <p><strong>Sandwich</strong></p>
+            <div class="menu-item">
+                <h3>Ham Overload</h3>
+                <p><strong>₱145</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Spam Overload</h3>
+                <p><strong>₱125</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Bacon Overload</h3>
+                <p><strong>₱125</strong></p>
+            </div>
+            <br>
+            <div class="menu-item">
+                <h3>Chicken Overload</h3>
+                <p><strong>₱125</strong></p>
+            </div>
+    <br>
+    <p><strong>Chicken Poppers</strong></p>
+            <div class="menu-item">
+                <h3>Honey Garlic</h3>
+                <p><strong>₱145</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Garlic Parmesan</h3>
+                <p><strong>₱145</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Sriracha Mayo</h3>
+                <p><strong>₱145</strong></p>
+            </div><br>
+    <p><strong>Solo Fries</strong></p>
+            <div class="menu-item">
+                <h3>Cheese</h3>
+                <p><strong>₱85</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Barbecue</h3>
+                <p><strong>₱85</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Sour Cream</h3>
+                <p><strong>₱85</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Plain Salt</h3>
+                <p><strong>₱85</strong></p>
+            </div><br>
+    <p><strong>Pasta</strong></p>
+            <div class="menu-item">
+                <h3>Chicken Pesto</h3>
+                <p><strong>₱185</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Truffle Mushroom</h3>
+                <p><strong>₱185</strong></p>
+            </div><br>
+            <div class="menu-item">
+                <h3>Shrimp Aglio Olio</h3>
+                <p><strong>₱185</strong></p>
+            </div><br>
+    
+    <h3>PASTRIES</h3>
+    <p><strong>Croissant</strong></p>
+        <div class="menu-item">
+            <h3>Pistachio</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Alcapone</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Toblerone</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Salted Caramel Choco</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Chocnut Butter</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Custard Cream</h3>
+            <p><strong>₱150</strong></p>
+        </div><br>
+
+    <p><strong>Sweet Fix</strong></p>
+        <div class="menu-item">
+            <h3>Chocolate Chip Cookie</h3>
+            <p><strong>₱55</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Biscoff Cookie</h3>
+            <p><strong>₱65</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Smores Cookie</h3>
+            <p><strong>₱55</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Red Velvet Cookie</h3>
+            <p><strong>₱65</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Brownies</h3>
+            <p><strong>₱90</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Biscoff Chewy Cookie</h3>
+            <p><strong>₱100</strong></p>
+        </div><br>
+        <div class="menu-item">
+            <h3>Dubai Chewy Cookie</h3>
+            <p><strong>₱110</strong></p>
+        </div>  <br>  
+        
+</div>
+</section>
+
+<section>
+    <h2>Featured Photos</h2>
+    <div class="products">
+        <img src="Images/side1.jpg" alt="Food">
+        <img src="Images/food-bg.jpg" alt="Food">
+        <img src="Images/side5.jpg" alt="Interior">
+        <img src="Images/side2.jpg" alt="Outside View">
+        <img src="Images/side3.jpg" alt="Outside View">
+        <img src="Images/side4.jpg" alt="Outside View">
+    </div>
+</section>
+
+
+
+<section class="form-container" id="order">
+    <h2>Order Now</h2>
+    <form>
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Phone or Email</label>
+        <input type="text" required>
+
+        <label>Choose Your Order/s</label>
+        <div>
+            <strong>Drinks:</strong><br>
+            <strong>Coffee-Based:</strong><br>
+            <input type="checkbox" name="items[]" value="Americano Hot">Americano Hot (₱85)<br>
+            <input type="checkbox" name="items[]" value="Americano Cold">Americano Cold (₱75)<br>
+            <input type="checkbox" name="items[]" value="Cappuccino Hot">Cappuccino Hot (₱90)<br>
+            <input type="checkbox" name="items[]" value="Latte Hot">Latte Hot (₱90)<br>
+            <input type="checkbox" name="items[]" value="Latte Cold">Latte Cold (₱110)<br>
+            <input type="checkbox" name="items[]" value="Spanish Latte Hot">Spanish Latte Hot (₱110)<br>
+            <input type="checkbox" name="items[]" value="Spanish Latte Cold">Spanish Latte Cold (₱130)<br>
+            <input type="checkbox" name="items[]" value="Vanilla Hot">Vanilla Hot (₱110)<br>
+            <input type="checkbox" name="items[]" value="Vanilla Cold">Vanilla Cold (₱140)<br>
+            <strong>Milk-Based:</strong><br>
+            <input type="checkbox" name="items[]" value="Matcha Hot">Matcha Hot (₱120)<br>
+            <input type="checkbox" name="items[]" value="Matcha Cold">Matcha Cold (₱140)<br>
+            <input type="checkbox" name="items[]" value="Matcha Berry Cold">Matcha Berry Cold (₱150)<br>
+            <input type="checkbox" name="items[]" value="Signature Chocolate Hot">Signature Chocolate Hot (₱110)<br>
+            <input type="checkbox" name="items[]" value="Signature Chocolate Cold">Signature Chocolate Cold (₱130)<br>
+            <input type="checkbox" name="items[]" value="Choco Berry Cold">Choco Berry Cold (₱140)<br>
+            <input type="checkbox" name="items[]" value="Strawberry Milk Cold">Strawberry Milk Cold (₱130)<br>
+            <strong>Frappe:</strong><br>
+            <input type="checkbox" name="items[]" value="Chocolate Chip Frappe">Chocolate Chip Frappe (₱150)<br>
+            <input type="checkbox" name="items[]" value="Cookies & Cream Frappe">Cookies & Cream Frappe (₱150)<br>
+            <input type="checkbox" name="items[]" value="Blueberry & Cream Frappe">Blueberry & Cream Frappe (₱150)<br>
+            <input type="checkbox" name="items[]" value="Strawberry & Cream Frappe">Strawberry & Cream Frappe (₱150)<br>
+            <input type="checkbox" name="items[]" value="Matcha & Cream Frappe">Matcha & Cream Frappe (₱150)<br>
+            <input type="checkbox" name="items[]" value="Pure Matcha Frappe">Pure Matcha Frappe (₱150)<br>
+            <strong>Signature Drinks:</strong><br>
+            <input type="checkbox" name="items[]" value="Sea Salt Cream">Sea Salt Cream (₱140)<br>
+            <input type="checkbox" name="items[]" value="Coconut Latte">Coconut Latte (₱150)<br>
+            <input type="checkbox" name="items[]" value="Triple White">Triple White (₱155)<br>
+            <input type="checkbox" name="items[]" value="Iced Breve Float">Iced Breve Float (₱155)<br>
+            <strong>Cloud Series:</strong><br>
+            <input type="checkbox" name="items[]" value="Ube Sea Salt">Ube Sea Salt (₱140)<br>
+            <input type="checkbox" name="items[]" value="Nutella Sea Salt">Nutella Sea Salt (₱155)<br>
+            <input type="checkbox" name="items[]" value="Biscoff Sea Salt">Biscoff Sea Salt (₱165)<br>
+            <strong>Biscoff Series:</strong><br>
+            <input type="checkbox" name="items[]" value="Biscoff Latte">Biscoff Latte (₱165)<br>
+            <input type="checkbox" name="items[]" value="Biscoff Frappe">Biscoff Frappe (₱150)<br>
+            <strong>Customize Your Drink:</strong><br>
+            <input type="checkbox" name="items[]" value="Espresso Shot">Espresso Shot (₱25)<br>
+            <input type="checkbox" name="items[]" value="Syrup/Sauce">Syrup/Sauce (₱25)<br>
+            <input type="checkbox" name="items[]" value="Whipped Cream">Whipped Cream (₱25)<br>
+            <input type="checkbox" name="items[]" value="Caramel/Choco Drizzle">Caramel/Choco Drizzle (₱25)<br>
+            <input type="checkbox" name="items[]" value="Sub Oat">Sub Oat (₱40)<br>
+            <input type="checkbox" name="items[]" value="Coffee Jelly">Coffee Jelly (₱20)<br>
+            <strong>Food:</strong><br>
+            <strong>Sandwich:</strong><br>
+            <input type="checkbox" name="items[]" value="Ham Overload Sandwich">Ham Overload Sandwich (₱145)<br>
+            <input type="checkbox" name="items[]" value="Spam Overload Sandwich">Spam Overload Sandwich (₱125)<br>
+            <input type="checkbox" name="items[]" value="Bacon Overload Sandwich">Bacon Overload Sandwich (₱125)<br>
+            <input type="checkbox" name="items[]" value="Chicken Overload Sandwich">Chicken Overload Sandwich (₱125)<br>
+            <strong>Chicken Poppers:</strong><br>
+            <input type="checkbox" name="items[]" value="Honey Garlic Chicken Poppers">Honey Garlic Chicken Poppers (₱145)<br>
+            <input type="checkbox" name="items[]" value="Garlic Parmesan Chicken Poppers">Garlic Parmesan Chicken Poppers (₱145)<br>
+            <input type="checkbox" name="items[]" value="Sriracha Mayo Chicken Poppers">Sriracha Mayo Chicken Poppers (₱145)<br>
+            <strong>Solo Fries:</strong><br>
+            <input type="checkbox" name="items[]" value="Cheese Fries">Cheese Fries (₱85)<br>
+            <input type="checkbox" name="items[]" value="Barbecue Fries">Barbecue Fries (₱85)<br>
+            <input type="checkbox" name="items[]" value="Sour Cream Fries">Sour Cream Fries (₱85)<br>
+            <input type="checkbox" name="items[]" value="Plain Salt Fries">Plain Salt Fries (₱85)<br>
+            <strong>Pasta:</strong><br>
+            <input type="checkbox" name="items[]" value="Chicken Pesto Pasta">Chicken Pesto Pasta (₱185)<br>
+            <input type="checkbox" name="items[]" value="Truffle Mushroom Pasta">Truffle Mushroom Pasta (₱185)<br>
+            <input type="checkbox" name="items[]" value="Shrimp Aglio Olio Pasta">Shrimp Aglio Olio Pasta (₱185)<br>
+            <strong>Pastries:</strong><br>
+            <strong>Croissant:</strong><br>
+            <input type="checkbox" name="items[]" value="Pistachio Croissant">Pistachio Croissant (₱150)<br>
+            <input type="checkbox" name="items[]" value="Alcapone Croissant">Alcapone Croissant (₱150)<br>
+            <input type="checkbox" name="items[]" value="Toblerone Croissant">Toblerone Croissant (₱150)<br>
+            <input type="checkbox" name="items[]" value="Salted Caramel Choco Croissant">Salted Caramel Choco Croissant (₱150)<br>
+            <input type="checkbox" name="items[]" value="Chocnut Butter Croissant">Chocnut Butter Croissant (₱150)<br>
+            <input type="checkbox" name="items[]" value="Custard Cream Croissant">Custard Cream Croissant (₱150)<br>
+            <strong>Sweet Fix:</strong><br>
+            <input type="checkbox" name="items[]" value="Chocolate Chip Cookie">Chocolate Chip Cookie (₱55)<br>
+            <input type="checkbox" name="items[]" value="Biscoff Cookie">Biscoff Cookie (₱65)<br>
+            <input type="checkbox" name="items[]" value="Smores Cookie">Smores Cookie (₱55)<br>
+            <input type="checkbox" name="items[]" value="Red Velvet Cookie">Red Velvet Cookie (₱65)<br>
+            <input type="checkbox" name="items[]" value="Brownies">Brownies (₱90)<br>
+            <input type="checkbox" name="items[]" value="Biscoff Chewy Cookie">Biscoff Chewy Cookie (₱100)<br>
+            <input type="checkbox" name="items[]" value="Dubai Chewy Cookie">Dubai Chewy Cookie (₱110)<br>
+        </div>
+
+        <label>Special Requests</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+
+<section class="contact-section">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> 162 Camino Drive, San Nicolas, Gapan City</p>
+    <p><strong>Email:</strong> bettercoffee.bc@gmail.com</p>
+    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=100088264574494">Visit our page</a> | 
+        <a href="https://www.messenger.com/t/100088264574494">Message us</a></p>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Better Coffee | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
